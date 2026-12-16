@@ -468,7 +468,7 @@ body.aopen .stage, body.aopen .members, body.aopen #overlay { visibility: hidden
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 (function () {
-  var text = "Always G", el = document.getElementById("typed");
+  var text = "SUN LOVE", el = document.getElementById("typed");
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduce) { el.textContent = text; }
   else {
